@@ -27,11 +27,11 @@ Ninguna de las tres regiones posee un volumen promedio lo suficientemente alto p
 A pesar de que la **Región 1** tiene el menor volumen de petróleo en promedio (68.73 miles de barriles), su modelo predictivo demostró una precisión excepcional (RMSE de 0.89). Esta precisión permitió seleccionar con gran exactitud los pozos más rentables, logrando la ganancia promedio estimada más alta (**$4,560,451.06 USD**) y siendo la única región capaz de mantener el riesgo de pérdida financiera por debajo del umbral del 2.5% estipulado por el negocio. 
 
 ## Estructura del Repositorio
-* `/datasets/`: (Carpeta ignorada) Contiene los archivos CSV originales `geo_data_0.csv`, `geo_data_1.csv` y `geo_data_2.csv`.
-* `oilygiant_project.ipynb`: Cuaderno de Jupyter con todo el código, análisis exploratorio, modelado y conclusiones.
+* `geo_data_0.csv`, `geo_data_1.csv`, `geo_data_2.csv`: Conjuntos de datos originales de las tres regiones geológicas.
+* `model_and_fit.py`: Script con todo el código: carga de datos, entrenamiento de modelos, matemáticas del negocio y análisis de riesgos mediante bootstrapping.
 * `README.md`: Resumen y hallazgos principales del proyecto.
 
 ## Cómo ejecutar este proyecto
-1. Clona este repositorio: `git clone https://github.com/tu-usuario/nombre-del-repo.git`
-2. Asegúrate de tener instaladas las dependencias: `pip install pandas numpy scikit-learn jupyter`
-3. Ejecuta el cuaderno utilizando Jupyter Notebook o Jupyter Lab.
+1. Clona este repositorio: `git clone https://github.com/carabagiioo/petroleo_OilyGiant.git`
+2. Asegúrate de tener instaladas las dependencias: `pip install pandas numpy scikit-learn`
+3. Ejecuta el script: `python model_and_fit.py`
